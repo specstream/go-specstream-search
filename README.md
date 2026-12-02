@@ -18,7 +18,7 @@ Every search runs on the fast tier: $1 per 1,000 searches, 937 ms median over 6,
 ```bash
 git clone https://github.com/specstream/go-specstream-search
 cd go-specstream-search
-go run ./cmd/specstream check          # live, no key, nothing charged
+go run ./cmd/specstream check          # live, free, no key
 ```
 
 ```

@@ -1,6 +1,6 @@
 // Command specstream searches and reads the live web through SpecStream from the terminal.
 //
-//	go run ./cmd/specstream check                    no key, nothing charged
+//	go run ./cmd/specstream check                    live, free, no key
 //	go run ./cmd/specstream search "EU AI Act guidance"
 //	go run ./cmd/specstream extract https://example.com/page
 //	go run ./cmd/specstream cse|bing|tavily|exa "best crm for startups"

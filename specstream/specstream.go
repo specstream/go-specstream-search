@@ -160,7 +160,7 @@ type Page struct {
 }
 
 // Extract runs POST /v1/extract: the main text of 1 to 20 pages, PDFs and Office files as Markdown,
-// $0.80 per 1,000 pages. A page with no text is not charged.
+// $0.80 per 1,000 pages.
 func (c *Client) Extract(ctx context.Context, urls []string) ([]Page, error) {
 	h, err := c.bearer()
 	if err != nil {
@@ -296,7 +296,7 @@ type Dialect struct {
 	Curl     string `json:"curl"`
 }
 
-// Dialects lists every drop-in route, live. No key, nothing charged.
+// Dialects lists every drop-in route, live. Free, no key.
 func (c *Client) Dialects(ctx context.Context) ([]Dialect, error) {
 	var out struct {
 		Data struct {
@@ -317,7 +317,7 @@ type List struct {
 	PriceUSD float64 `json:"price_usd"`
 }
 
-// FindLists searches the ready data lists by words, largest first. No key, nothing charged.
+// FindLists searches the ready data lists by words, largest first. Free, no key.
 func (c *Client) FindLists(ctx context.Context, q string, limit int) ([]List, error) {
 	var out struct {
 		Lists []List `json:"lists"`
